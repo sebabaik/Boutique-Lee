@@ -1,0 +1,28 @@
+/* ── 2. CURSOR PERSONALIZADO ── */
+
+.cursor,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.cursor {
+  width: 10px;
+  height: 10px;
+  background: var(--dorado);
+  z-index: 9999;
+}
+
+.cursor-ring {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--dorado);
+  z-index: 9998;
+  opacity: 0.6;
+}
+
+

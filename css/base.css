@@ -1,0 +1,49 @@
+/* ============================================================
+   BOUTIQUE LEE — Hoja de Estilos Principal
+   1. Variables y Reset
+   2. Cursor personalizado
+   3. Barra superior (Topbar)
+   4. Navegación
+   5. Hero
+   6. Estadísticas
+   7. Catálogo (tabs + grilla + tarjetas)
+   8. Sección Dirección
+   9. Footer
+   10. Animaciones y efectos
+   11. Responsivo (mobile)
+   ============================================================ */
+
+
+/* ── 1. VARIABLES Y RESET ── */
+
+:root {
+  --crema:     #0b1622;
+  --beige:     #1a3a5c;
+  --beige-med: #132236;
+  --dorado:    #c8d8e8;
+  --dorado-cl: #e0ecf5;
+  --dorado-sh: #c8d8e8;
+  --cafe:      #132236;
+  --cafe-cl:   #1a3a5c;
+  --texto:     #f0ece4;
+  --gris:      #8aa3bc;
+  --blanco:    #0f1e2e;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--crema);
+  color: var(--texto);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+

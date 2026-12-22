@@ -1,0 +1,41 @@
+/* ── 11. RESPONSIVO ── */
+
+@media (max-width: 900px) {
+  nav { padding: 0 16px; }
+  .nav-cats { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-left { padding: 44px 24px; }
+  .catalogo { padding: 50px 16px; }
+  .seccion-dir {
+    grid-template-columns: 1fr;
+    padding: 60px 20px;
+    gap: 36px;
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+  .stats { flex-wrap: wrap; }
+  .stat { min-width: 140px; }
+}
+
+@media (max-width: 500px) {
+  .grilla {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .tarjeta-img {
+    height: 180px;
+    font-size: 3rem;
+  }
+  .tarjeta-img .slide img {
+    object-fit: cover;
+    background: var(--beige-med);
+  }
+}
+
+@media (hover: none) {
+  .cursor, .cursor-ring { display: none; }
+  body { cursor: auto; }
+}

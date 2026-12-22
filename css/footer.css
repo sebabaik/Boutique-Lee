@@ -1,0 +1,35 @@
+/* ── 9. FOOTER ── */
+
+footer {
+  background: #060e17;
+  padding: 36px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-logo {
+  font-family: 'Italiana', serif;
+  font-size: 1.5rem;
+  color: var(--dorado);
+  letter-spacing: 4px;
+}
+
+.footer-txt {
+  font-size: 0.75rem;
+  color: var(--gris);
+  letter-spacing: 1px;
+}
+
+.footer-link a {
+  color: var(--gris);
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: color 0.2s;
+}
+
+.footer-link a:hover { color: var(--dorado); }
+
+

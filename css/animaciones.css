@@ -1,0 +1,103 @@
+/* ── 10. ANIMACIONES Y EFECTOS ── */
+
+/* Fade-in scroll */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Ripple */
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(200,216,232,0.25);
+  transform: scale(0);
+  animation: ripple-anim 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple-anim {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* Zoom modal */
+.zoom-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.88);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  cursor: default;
+}
+
+.zoom-modal.abierto {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.zoom-modal img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: cover;
+  transform: scale(0.8);
+  transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1);
+}
+
+.zoom-modal.abierto img { transform: scale(1); }
+
+.zoom-cerrar {
+  position: fixed;
+  top: 20px;
+  right: 28px;
+  color: white;
+  font-size: 2.6rem;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  transition: background 0.2s;
+}
+
+.zoom-cerrar:hover { background: rgba(255,255,255,0.3); }
+
+.zoom-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  font-size: 2rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.zoom-nav:hover { background: rgba(255,255,255,0.3); }
+.zoom-nav.prev  { left: 20px; }
+.zoom-nav.next  { right: 20px; }
+
+
